@@ -1,4 +1,5 @@
 window.siteConfig = {
+  favicon: "images/favicon.svg",
   photos: [
     "images/portfolio/01-bridal-carousel.jpg",
     "images/portfolio/02-stage-carousel.jpg",
