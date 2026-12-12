@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#26303B">
+  <meta name="theme-color" content="#EBEBDD">
   <title>Darybel | Фотограф</title>
   <link rel="icon" data-site-favicon>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -23,38 +23,153 @@
     <section class="gallery" aria-label="Портфолио">
       <p class="gallery__eyebrow">01 / Портфолио</p>
       <h2>Избранные кадры</h2>
-      <div class="gallery__grid">
-        <figure class="gallery__item"><img data-photo-index="0" alt="Невеста в винтажном образе с розой"></figure>
-        <figure class="gallery__item"><img data-photo-index="1" alt="Артистка цирка на сцене" loading="lazy"></figure>
-        <figure class="gallery__item"><img data-photo-index="2" alt="Девушка с собакой у новогодней елки" loading="lazy"></figure>
-        <figure class="gallery__item"><img data-photo-index="3" alt="Крупный портрет пары" loading="lazy"></figure>
-        <figure class="gallery__item"><img data-photo-index="4" alt="Портрет будущей мамы с цветком" loading="lazy"></figure>
-        <figure class="gallery__item"><img data-photo-index="5" alt="Женский портрет с кудрявыми волосами" loading="lazy"></figure>
-        <figure class="gallery__item"><img data-photo-index="6" alt="Пара под осенними листьями" loading="lazy"></figure>
-        <figure class="gallery__item"><img data-photo-index="7" alt="Драматичный мужской портрет" loading="lazy"></figure>
-        <figure class="gallery__item"><img data-photo-index="8" alt="Мужской портрет на осеннем поле" loading="lazy"></figure>
+      <div class="gallery__carousel" data-gallery-carousel>
+        <button class="gallery__arrow gallery__arrow--previous" type="button" aria-label="Предыдущее фото" aria-controls="gallery-photos">
+          <span aria-hidden="true">←</span>
+        </button>
+        <div class="gallery__grid" id="gallery-photos">
+          <figure class="gallery__item is-active"><img data-photo-index="0" alt="Невеста в винтажном образе с розой"></figure>
+          <figure class="gallery__item"><img data-photo-index="1" alt="Артистка цирка на сцене" loading="lazy"></figure>
+          <figure class="gallery__item"><img data-photo-index="2" alt="Девушка с собакой у новогодней елки" loading="lazy"></figure>
+          <figure class="gallery__item"><img data-photo-index="3" alt="Крупный портрет пары" loading="lazy"></figure>
+          <figure class="gallery__item"><img data-photo-index="4" alt="Портрет будущей мамы с цветком" loading="lazy"></figure>
+          <figure class="gallery__item"><img data-photo-index="5" alt="Женский портрет с кудрявыми волосами" loading="lazy"></figure>
+          <figure class="gallery__item"><img data-photo-index="6" alt="Пара под осенними листьями" loading="lazy"></figure>
+          <figure class="gallery__item"><img data-photo-index="7" alt="Драматичный мужской портрет" loading="lazy"></figure>
+          <figure class="gallery__item"><img data-photo-index="8" alt="Мужской портрет на осеннем поле" loading="lazy"></figure>
+        </div>
+        <button class="gallery__arrow gallery__arrow--next" type="button" aria-label="Следующее фото" aria-controls="gallery-photos">
+          <span aria-hidden="true">→</span>
+        </button>
+      </div>
+      <div class="gallery__pagination" role="group" aria-label="Выбор фотографии">
+        <button class="gallery__indicator is-active" type="button" data-gallery-indicator aria-label="Показать фото 1" aria-controls="gallery-photos" aria-current="true">1</button>
+        <button class="gallery__indicator" type="button" data-gallery-indicator aria-label="Показать фото 2" aria-controls="gallery-photos">2</button>
+        <button class="gallery__indicator" type="button" data-gallery-indicator aria-label="Показать фото 3" aria-controls="gallery-photos">3</button>
+        <button class="gallery__indicator" type="button" data-gallery-indicator aria-label="Показать фото 4" aria-controls="gallery-photos">4</button>
+        <button class="gallery__indicator" type="button" data-gallery-indicator aria-label="Показать фото 5" aria-controls="gallery-photos">5</button>
+        <button class="gallery__indicator" type="button" data-gallery-indicator aria-label="Показать фото 6" aria-controls="gallery-photos">6</button>
+        <button class="gallery__indicator" type="button" data-gallery-indicator aria-label="Показать фото 7" aria-controls="gallery-photos">7</button>
+        <button class="gallery__indicator" type="button" data-gallery-indicator aria-label="Показать фото 8" aria-controls="gallery-photos">8</button>
+        <button class="gallery__indicator" type="button" data-gallery-indicator aria-label="Показать фото 9" aria-controls="gallery-photos">9</button>
       </div>
     </section>
 
     <section class="services" aria-labelledby="services-title">
       <p class="services__eyebrow">02 / Съёмки</p>
-      <h2 id="services-title">Услуги</h2>
+      <h2 id="services-title">Виды съемок</h2>
       <div class="services__grid">
         <article class="service-card">
           <h3>Индивидуальная</h3>
           <p>Индивидуальная съемка на улице или в студии.</p>
-          <strong>от 100 BYN</strong>
         </article>
         <article class="service-card">
           <h3>Семейная</h3>
           <p>Теплые кадры, которые останутся с вами навсегда. Запечатлим ваши эмоции, объятия и смех.</p>
-          <strong>от 150 BYN</strong>
         </article>
         <article class="service-card">
           <h3>Love Story</h3>
           <p>Прогулка и кадры о вас двоих.</p>
-          <strong>от 130 BYN</strong>
         </article>
+      </div>
+    </section>
+
+    <section class="pricing" aria-labelledby="pricing-title">
+      <p class="pricing__eyebrow">03 / Услуги</p>
+      <h2 id="pricing-title">Услуги</h2>
+      <div class="pricing__list">
+        <article class="pricing__item">
+          <span class="pricing__number">01</span>
+          <div class="pricing__details">
+            <h3>Часовая фотосъемка</h3>
+            <p>Подбор и бронирование локации</p>
+            <p>Помощь в подборе образов</p>
+            <p>Подбор референсов для фотосъемки</p>
+            <p>45 фотографий в обработке</p>
+            <p>Видео-рилс</p>
+            <p>Ведение на протяжении всего процесса</p>
+          </div>
+          <p class="pricing__price">100 BYN</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="faq" aria-labelledby="faq-title">
+      <p class="faq__eyebrow">04 / Вопрос-ответ</p>
+      <h2 id="faq-title">Вопрос-ответ</h2>
+      <div class="faq__list">
+        <details class="faq__item">
+          <summary class="faq__question">
+            <span class="faq__number">01</span>
+            <span class="faq__question-text">Как записаться на съёмку?</span>
+            <span class="faq__chevron" aria-hidden="true"></span>
+          </summary>
+          <div class="faq__answer">
+            <p>Напишите мне в соцсетях нажав кнопку «Записаться на съёмку» — обсудим дату и детали.</p>
+          </div>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__question">
+            <span class="faq__number">02</span>
+            <span class="faq__question-text">Где проходит съёмка?</span>
+            <span class="faq__chevron" aria-hidden="true"></span>
+          </summary>
+          <div class="faq__answer">
+            <p>В студии или на улице — локацию подберём вместе.</p>
+          </div>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__question">
+            <span class="faq__number">03</span>
+            <span class="faq__question-text">Поможете подготовиться к съёмке?</span>
+            <span class="faq__chevron" aria-hidden="true"></span>
+          </summary>
+          <div class="faq__answer">
+            <p>Помогу подобрать образы и референсы для съёмки.</p>
+          </div>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__question">
+            <span class="faq__number">04</span>
+            <span class="faq__question-text">Сколько фотографий я получу?</span>
+            <span class="faq__chevron" aria-hidden="true"></span>
+          </summary>
+          <div class="faq__answer">
+            <p>В часовую съёмку входят 45 фотографий в обработке. Количество для других форматов обсудим при записи.</p>
+          </div>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__question">
+            <span class="faq__number">05</span>
+            <span class="faq__question-text">Когда будут готовы фотографии?</span>
+            <span class="faq__chevron" aria-hidden="true"></span>
+          </summary>
+          <div class="faq__answer">
+            <p>Срок обработки и передачи готовых фотографий до 3х дней</p>
+          </div>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__question">
+            <span class="faq__number">06</span>
+            <span class="faq__question-text">Порядок оплаты</span>
+            <span class="faq__chevron" aria-hidden="true"></span>
+          </summary>
+          <div class="faq__answer">
+            <p>Съемка осуществляется по предоплате 50% от стоимости. Остаток оплачивается после съемки.
+              Стоимость фотостудии в цену съемки не входит и оплачивается отдельно.
+            </p>
+          </div>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__question">
+            <span class="faq__number">07</span>
+            <span class="faq__question-text">Общие правила съемки</span>
+            <span class="faq__chevron" aria-hidden="true"></span>
+          </summary>
+          <div class="faq__answer">
+            <p>При необходимость подготовиться (переодеться) следует прийти в фотостудию на 10 минут раньше. При опоздании на съемку, время съемки не увеличивается, а остается тем же.</p>
+          </div>
+        </details>
       </div>
     </section>
 
@@ -118,6 +233,37 @@
     } else {
       galleryItems.forEach((item) => item.classList.add("is-visible"));
     }
+
+    const galleryCarousel = document.querySelector("[data-gallery-carousel]");
+    if (galleryCarousel) {
+      const carouselItems = Array.from(galleryItems);
+      const indicators = Array.from(document.querySelectorAll("[data-gallery-indicator]"));
+      const previousButton = galleryCarousel.querySelector(".gallery__arrow--previous");
+      const nextButton = galleryCarousel.querySelector(".gallery__arrow--next");
+      let activeIndex = 0;
+
+      const showPhoto = (index) => {
+        activeIndex = (index + carouselItems.length) % carouselItems.length;
+        carouselItems.forEach((item, itemIndex) => {
+          item.classList.toggle("is-active", itemIndex === activeIndex);
+        });
+        indicators.forEach((indicator, itemIndex) => {
+          indicator.classList.toggle("is-active", itemIndex === activeIndex);
+          if (itemIndex === activeIndex) {
+            indicator.setAttribute("aria-current", "true");
+          } else {
+            indicator.removeAttribute("aria-current");
+          }
+        });
+      };
+
+      previousButton.addEventListener("click", () => showPhoto(activeIndex - 1));
+      nextButton.addEventListener("click", () => showPhoto(activeIndex + 1));
+      indicators.forEach((indicator, index) => {
+        indicator.addEventListener("click", () => showPhoto(index));
+      });
+    }
+
   </script>
 </body>
 </html>
