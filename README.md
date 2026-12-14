@@ -52,5 +52,7 @@ portfolio/
 
 ## 📫 Контакты
 **GitHub:** [vincerids](https://github.com/vincerids)
+
 **Telegram:** [@vincerid](https://t.me/vincerid)
+
 **Email:** vincerid.code@gmail.com
